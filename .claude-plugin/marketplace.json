@@ -1,0 +1,17 @@
+{
+  "name": "media-buying-marketplace",
+  "description": "Marketplace for digital media strategy and buying skills for Claude Code",
+  "owner": {
+    "name": "Thiago Carneiro"
+  },
+  "plugins": [
+    {
+      "name": "media-strategy-buying-skill",
+      "description": "Digital media strategy, buying, and optimization skills for Google Ads and Meta (Facebook/Instagram)",
+      "source": {
+        "source": "github",
+        "repo": "thiagocarneiro/media-strategy-buying-skill"
+      }
+    }
+  ]
+}
